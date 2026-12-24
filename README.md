@@ -35,4 +35,4 @@
 
 ## 動作環境
 - Minecraft Education (1.21.x 以降) / Minecraft Bedrock Edition
-- `@minecraft/server`: `1.10.0`
+- `@minecraft/server`: `1.12.0`
